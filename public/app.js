@@ -20,7 +20,7 @@ const PRODUCTS = [
   { id: "mille-feuille", name: "MILLE FEUILLE", price: 6.8, color: "#8eb6ea" },
   { id: "tarte-fruits", name: "TARTE AUX FRUITS", price: 6.8, color: "#8eb6ea" },
   { id: "oulmes", name: "OULMES YEM", price: 5.0, color: "#6fd3d0" },
-  { id: "foret-noire", name: "FORET NOIRE", price: 6.0, color: "#6fd3d0" },
+  { id: "foret-noire", name: "FORET NOIRE", price: 6.8, color: "#6fd3d0" },
   { id: "fruit-import", name: "FRUIT IMPORT", price: 7.0, color: "#6fd3d0" },
   { id: "fruit-local-2", name: "FRUIT LOCAL 2", price: 4.5, color: "#6fd3d0" },
   { id: "fruit-local-3", name: "FRUIT LOCAL 3", price: 3.0, color: "#f0a15a" },
