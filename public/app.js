@@ -6,7 +6,7 @@ const PRODUCTS = [
   { id: "salad-g", name: "SALAD BAR G", price: 25.0, color: "#f3a0b5" },
   { id: "plat-classic", name: "PLAT CLASSIC", price: 13.5, color: "#f3a0b5" },
   { id: "plat-super", name: "PLAT SUPER", price: 19.0, color: "#f3a0b5" },
-  { id: "plat-excel", name: "PLAT EXCEL", price: 24.5, color: "#f3a0b5" },
+  { id: "plat-excel", name: "PLAT EXCEL", price: 24.6, color: "#f3a0b5" },
   { id: "yaourt", name: "YAOURT", price: 2.3, color: "#c9a0e8" },
   { id: "dessert-classic", name: "DESSERT CLASSIC", price: 2.95, color: "#c9a0e8" },
   { id: "dessert-super", name: "DESSERT SUPER", price: 4.35, color: "#c9a0e8" },
