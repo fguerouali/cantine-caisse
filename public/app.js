@@ -16,6 +16,7 @@ const PRODUCTS = [
   { id: "ain-saiss", name: "AIN SAISS", price: 1.6, color: "#8eb6ea" },
   { id: "pain", name: "PAIN", price: 1.05, color: "#8eb6ea" },
   { id: "foret-noire", name: "FORET NOIRE", price: 6.8, color: "#6fd3d0" },
+  { id: "fruit-import", name: "FRUIT IMPORT", price: 7.0, color: "#6fd3d0" },
   { id: "fruit-local-2", name: "FRUIT LOCAL 2", price: 4.5, color: "#6fd3d0" },
   { id: "couscous", name: "COUSCOUS", price: 20.0, color: "#f3a0b5" },
 ];
