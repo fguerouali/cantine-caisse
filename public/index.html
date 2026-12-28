@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#1c3d32" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Caisse Cantine</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231c3d32'/><text x='32' y='42' text-anchor='middle' font-size='28' fill='white' font-family='Arial'>C</text></svg>" />
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <p class="eyebrow">Cantine</p>
+        <h1>Caisse</h1>
+      </div>
+      <p class="hint">Appuyez sur un produit<br />pour l’ajouter</p>
+    </header>
+
+    <main class="grid" id="grid" aria-label="Liste des produits"></main>
+
+    <footer class="dock">
+      <div class="dock-info">
+        <span id="countLabel">Aucun produit</span>
+        <strong id="liveTotal" hidden></strong>
+      </div>
+      <button type="button" class="btn-valider" id="btnValider" disabled>Valider</button>
+    </footer>
+  </div>
+
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <p class="sheet-kicker">Total à payer</p>
+      <h2 id="sheetTitle" class="sheet-total">0,00</h2>
+      <p class="sheet-unit">YEM</p>
+      <ul class="sheet-list" id="sheetList"></ul>
+      <button type="button" class="btn-new" id="btnNew">Nouvelle commande</button>
+      <button type="button" class="btn-back" id="btnBack">Revenir à la caisse</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
